@@ -127,6 +127,27 @@ void enqueuePriorityPatient(List* patient)
 
 //=============== Insert At The End ( List ) ==================
 
+
+/*
+void insertList( List* node ){
+
+    if( head == NULL ){
+        head = node ;
+        enqueuePriorityPatient( node ) ;
+        return ;
+    }
+
+    List* temp = head ;
+    while( temp->next )
+        temp = temp->next ;
+
+    temp->next = node ;
+
+    enqueuePriorityPatient( node ) ;
+}
+
+*/
+
 void insertList( List* node ){
 
     if( head == NULL ){
